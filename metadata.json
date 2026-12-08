@@ -1,0 +1,8 @@
+{
+  "name": "Curio & Crate",
+  "description": "An ultra-realistic zen companion and home reconstruction simulation with Highrise-style 2D cel-shaded tactile UI and items.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

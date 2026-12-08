@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-07T18:31:50.521Z",
+  "byCatalogId": {
+    "base_underwear_top": {
+      "views": {
+        "threeQuarter": "/sprites/base_underwear/top_threeQuarter.png",
+        "front": "/sprites/base_underwear/top_front.png",
+        "side": "/sprites/base_underwear/top_side.png",
+        "back": "/sprites/base_underwear/top_back.png",
+        "thumbnail": "/sprites/base_underwear/top_threeQuarter.png"
+      },
+      "catalogId": "base_underwear_top",
+      "format": "png"
+    },
+    "base_underwear_bottom": {
+      "views": {
+        "threeQuarter": "/sprites/base_underwear/bottom_threeQuarter.png",
+        "front": "/sprites/base_underwear/bottom_front.png",
+        "side": "/sprites/base_underwear/bottom_side.png",
+        "back": "/sprites/base_underwear/bottom_back.png",
+        "thumbnail": "/sprites/base_underwear/bottom_threeQuarter.png"
+      },
+      "catalogId": "base_underwear_bottom",
+      "format": "png"
+    },
+    "avatar_hair_y2k_split_bob": {
+      "views": {
+        "threeQuarter": "/sprites/avatar_hair/y2k_split_bob_threeQuarter.png?v=1796618484910",
+        "front": "/sprites/avatar_hair/y2k_split_bob_front.png?v=1796618484910",
+        "side": "/sprites/avatar_hair/y2k_split_bob_side.png?v=1796618484910",
+        "back": "/sprites/avatar_hair/y2k_split_bob_back.png?v=1796618484910",
+        "thumbnail": "/sprites/avatar_hair/y2k_split_bob_threeQuarter.png?v=1796618484910"
+      },
+      "catalogId": "avatar_hair_y2k_split_bob",
+      "format": "png"
+    },
+    "avatar_hair_high_ponytail": {
+      "views": {
+        "threeQuarter": "/sprites/avatar_hair/high_ponytail_threeQuarter.png?v=1796618484910",
+        "front": "/sprites/avatar_hair/high_ponytail_front.png?v=1796618484910",
+        "side": "/sprites/avatar_hair/high_ponytail_side.png?v=1796618484910",
+        "back": "/sprites/avatar_hair/high_ponytail_back.png?v=1796618484910",
+        "thumbnail": "/sprites/avatar_hair/high_ponytail_threeQuarter.png?v=1796618484910"
+      },
+      "catalogId": "avatar_hair_high_ponytail",
+      "format": "png"
+    }
+  },
+  "byBaseKey": {
+    "base__top__3__ribbed_tank": {
+      "views": {
+        "threeQuarter": "/sprites/base_underwear/top_threeQuarter.png",
+        "front": "/sprites/base_underwear/top_front.png",
+        "side": "/sprites/base_underwear/top_side.png",
+        "back": "/sprites/base_underwear/top_back.png",
+        "thumbnail": "/sprites/base_underwear/top_threeQuarter.png"
+      },
+      "catalogId": "base_underwear_top",
+      "baseKey": "base__top__3__ribbed_tank",
+      "format": "png"
+    },
+    "base__top__3__lounge_tank": {
+      "views": {
+        "threeQuarter": "/sprites/base_underwear/top_threeQuarter.png",
+        "front": "/sprites/base_underwear/top_front.png",
+        "side": "/sprites/base_underwear/top_side.png",
+        "back": "/sprites/base_underwear/top_back.png",
+        "thumbnail": "/sprites/base_underwear/top_threeQuarter.png"
+      },
+      "catalogId": "base_underwear_top",
+      "baseKey": "base__top__3__lounge_tank",
+      "format": "png"
+    },
+    "base__top__3__ribbed_bralette": {
+      "views": {
+        "threeQuarter": "/sprites/base_underwear/top_threeQuarter.png",
+        "front": "/sprites/base_underwear/top_front.png",
+        "side": "/sprites/base_underwear/top_side.png",
+        "back": "/sprites/base_underwear/top_back.png",
+        "thumbnail": "/sprites/base_underwear/top_threeQuarter.png"
+      },
+      "catalogId": "base_underwear_top",
+      "baseKey": "base__top__3__ribbed_bralette",
+      "format": "png"
+    },
+    "base__top__3__modal_bralette": {
+      "views": {
+        "threeQuarter": "/sprites/base_underwear/top_threeQuarter.png",
+        "front": "/sprites/base_underwear/top_front.png",
+        "side": "/sprites/base_underwear/top_side.png",
+        "back": "/sprites/base_underwear/top_back.png",
+        "thumbnail": "/sprites/base_underwear/top_threeQuarter.png"
+      },
+      "catalogId": "base_underwear_top",
+      "baseKey": "base__top__3__modal_bralette",
+      "format": "png"
+    },
+    "base__bottom__3__boxer_briefs": {
+      "views": {
+        "threeQuarter": "/sprites/base_underwear/bottom_threeQuarter.png",
+        "front": "/sprites/base_underwear/bottom_front.png",
+        "side": "/sprites/base_underwear/bottom_side.png",
+        "back": "/sprites/base_underwear/bottom_back.png",
+        "thumbnail": "/sprites/base_underwear/bottom_threeQuarter.png"
+      },
+      "catalogId": "base_underwear_bottom",
+      "baseKey": "base__bottom__3__boxer_briefs",
+      "format": "png"
+    },
+    "base__bottom__3__woven_boxers": {
+      "views": {
+        "threeQuarter": "/sprites/base_underwear/bottom_threeQuarter.png",
+        "front": "/sprites/base_underwear/bottom_front.png",
+        "side": "/sprites/base_underwear/bottom_side.png",
+        "back": "/sprites/base_underwear/bottom_back.png",
+        "thumbnail": "/sprites/base_underwear/bottom_threeQuarter.png"
+      },
+      "catalogId": "base_underwear_bottom",
+      "baseKey": "base__bottom__3__woven_boxers",
+      "format": "png"
+    },
+    "base__bottom__3__lounge_brief_shorts": {
+      "views": {
+        "threeQuarter": "/sprites/base_underwear/bottom_threeQuarter.png",
+        "front": "/sprites/base_underwear/bottom_front.png",
+        "side": "/sprites/base_underwear/bottom_side.png",
+        "back": "/sprites/base_underwear/bottom_back.png",
+        "thumbnail": "/sprites/base_underwear/bottom_threeQuarter.png"
+      },
+      "catalogId": "base_underwear_bottom",
+      "baseKey": "base__bottom__3__lounge_brief_shorts",
+      "format": "png"
+    },
+    "base__bottom__3__modal_lounge_shorts": {
+      "views": {
+        "threeQuarter": "/sprites/base_underwear/bottom_threeQuarter.png",
+        "front": "/sprites/base_underwear/bottom_front.png",
+        "side": "/sprites/base_underwear/bottom_side.png",
+        "back": "/sprites/base_underwear/bottom_back.png",
+        "thumbnail": "/sprites/base_underwear/bottom_threeQuarter.png"
+      },
+      "catalogId": "base_underwear_bottom",
+      "baseKey": "base__bottom__3__modal_lounge_shorts",
+      "format": "png"
+    }
+  }
+}

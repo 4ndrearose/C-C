@@ -1,0 +1,1148 @@
+{
+  "schema_version": "highrise_paperdoll_master_catalog_v3",
+  "total_items": 95,
+  "engine_rules": {
+    "projection": "cheated_3_4_isometric",
+    "light_source": "front_top_left",
+    "rendering_style": "2d_flat_vector_cel_shaded_2_to_3_tones",
+    "gradient_exception": "makeup_blush_ombre_lips_and_special_effects_only",
+    "color_pipeline": {
+      "biological_slots_dynamic_active_palette": [
+        "body-flesh",
+        "hair_front",
+        "hair_back",
+        "eye",
+        "eyebrow",
+        "mouth",
+        "freckle",
+        "blush"
+      ],
+      "manufactured_slots_fixed_baked_color": [
+        "hat",
+        "shirt",
+        "pants",
+        "skirt",
+        "dress",
+        "fullsuit",
+        "shoes",
+        "bag",
+        "plushie",
+        "aura"
+      ]
+    },
+    "single_item_rule": "never_bundle_detachable_clips_ears_or_accessories",
+    "inclusive_fit_tags": [
+      "unisex",
+      "femme",
+      "masc"
+    ],
+    "supported_body_bases": [
+      "Slim",
+      "Mid Size",
+      "Plus Size",
+      "Thick Limbs"
+    ]
+  },
+  "collections": {
+    "hair": [
+      {
+        "item_id": "hair-sleek_wolf_cut",
+        "name": "Sleek Wolf Cut",
+        "slots": [
+          "hair_front",
+          "hair_back"
+        ],
+        "active_palette_enabled": true,
+        "silhouette": "Layered shaggy crown with wispy curtain bangs framing the 3/4 face and tapered shoulder-length back strands.",
+        "lighting": "Highlight arc above forehead and left temple bangs; darkest shadow at right-side nape.",
+        "style_fit": "unisex"
+      },
+      {
+        "item_id": "hair-oversized_twin_pigtails",
+        "name": "Oversized Twin Pigtails",
+        "slots": [
+          "hair_front",
+          "hair_back"
+        ],
+        "active_palette_enabled": true,
+        "silhouette": "Exaggerated high-volume pigtails for strong mobile silhouette; right pigtail foreshortened narrower in 3/4 view.",
+        "lighting": "Top-left spherical crown highlight; core shadow along underside of pigtails.",
+        "style_fit": "femme"
+      },
+      {
+        "item_id": "hair-messy_textured_bob",
+        "name": "Messy Textured Bob",
+        "slots": [
+          "hair_front",
+          "hair_back"
+        ],
+        "active_palette_enabled": true,
+        "silhouette": "Chin-length choppy bob with stray flyaway strands breaking the outer contour.",
+        "lighting": "2-3 discrete cel-shaded planes; left cheek strands brightly lit.",
+        "style_fit": "unisex"
+      },
+      {
+        "item_id": "hair-high_curly_puff_buns",
+        "name": "High Curly Puff Buns",
+        "slots": [
+          "hair_front",
+          "hair_back"
+        ],
+        "active_palette_enabled": true,
+        "silhouette": "Voluminous twin curly puffs anchored slightly left-and-up on the 3/4 crown with baby-hair edges.",
+        "lighting": "Rounded cluster highlights on top-left puff; deep shadow tucked behind right ear.",
+        "style_fit": "unisex"
+      },
+      {
+        "item_id": "hair-long_mermaid_waves",
+        "name": "Long Flowing Mermaid Waves",
+        "slots": [
+          "hair_front",
+          "hair_back"
+        ],
+        "active_palette_enabled": true,
+        "silhouette": "Waist-length S-curve waves; hair_back drapes behind body-flesh shoulders while hair_front frames temples.",
+        "lighting": "Ribbon-like highlight bands across wave crests on the left side.",
+        "style_fit": "femme"
+      },
+      {
+        "item_id": "hair-spiky_anime_mullet",
+        "name": "Spiky Anime Mullet",
+        "slots": [
+          "hair_front",
+          "hair_back"
+        ],
+        "active_palette_enabled": true,
+        "silhouette": "Sharp, dynamic spiked crown with longer tapered nape tails and asymmetric brow spikes.",
+        "lighting": "Crisp angular shadow wedges between spikes.",
+        "style_fit": "unisex"
+      },
+      {
+        "item_id": "hair-blunt_bangs_straight_long",
+        "name": "Blunt Bangs Straight Long",
+        "slots": [
+          "hair_front",
+          "hair_back"
+        ],
+        "active_palette_enabled": true,
+        "silhouette": "Straight hime-cut front locks with full curved elliptical bangs following the 3/4 brow line.",
+        "lighting": "Horizontal specular band across bangs; dark vertical shadow plane on right back hair.",
+        "style_fit": "femme"
+      },
+      {
+        "item_id": "hair-braided_space_buns",
+        "name": "Braided Space Buns",
+        "slots": [
+          "hair_front",
+          "hair_back"
+        ],
+        "active_palette_enabled": true,
+        "silhouette": "Compact braided buns with loose face-framing tendrils; right bun foreshortened.",
+        "lighting": "Simplified alternating braid segment highlights without fine pixel noise.",
+        "style_fit": "unisex"
+      },
+      {
+        "item_id": "hair-short_undercut_fade",
+        "name": "Short Undercut Fade",
+        "slots": [
+          "hair_front",
+          "hair_back"
+        ],
+        "active_palette_enabled": true,
+        "silhouette": "Swept-top volume with clean tapered sides that read clearly at phone scale.",
+        "lighting": "Strong top-left crown highlight; stepped shadow tone on faded side.",
+        "style_fit": "unisex"
+      },
+      {
+        "item_id": "hair-fluffy_curtain_shag",
+        "name": "Fluffy Curtain Bangs Shag",
+        "slots": [
+          "hair_front",
+          "hair_back"
+        ],
+        "active_palette_enabled": true,
+        "silhouette": "Feathered mid-length layers with parted curtain bangs and playful stray hairs.",
+        "lighting": "3-tone cel shading with soft-edged inner temple shadow.",
+        "style_fit": "unisex"
+      },
+      {
+        "item_id": "hair-sleek_low_ponytail",
+        "name": "Sleek Low Ponytail",
+        "slots": [
+          "hair_front",
+          "hair_back"
+        ],
+        "active_palette_enabled": true,
+        "silhouette": "Parted sleek crown with ponytail base shifted slightly left-and-up behind the 3/4 skull.",
+        "lighting": "High-contrast sleek sheen band across the crown.",
+        "style_fit": "unisex"
+      },
+      {
+        "item_id": "hair-wavy_shoulder_lob",
+        "name": "Wavy Shoulder Lob",
+        "slots": [
+          "hair_front",
+          "hair_back"
+        ],
+        "active_palette_enabled": true,
+        "silhouette": "Collarbone-length relaxed waves split cleanly between hair_front cheek pieces and hair_back drape.",
+        "lighting": "Left-front temple highlight; right-back shadow.",
+        "style_fit": "unisex"
+      },
+      {
+        "item_id": "hair-fluffy_textured_mullet",
+        "name": "Fluffy Textured Mullet",
+        "slots": [
+          "hair_front",
+          "hair_back"
+        ],
+        "style_fit": "unisex",
+        "active_palette_enabled": true,
+        "silhouette": "Choppy layered crown with soft brow-skimming bangs and tapered nape feathers; works across Slim to Plus Size frames.",
+        "lighting": "Highlight band above left temple and crown; deep core shadow under right-side nape."
+      },
+      {
+        "item_id": "hair-slicked_back_curtain_undercut",
+        "name": "Slicked-Back Curtain Undercut",
+        "slots": [
+          "hair_front",
+          "hair_back"
+        ],
+        "style_fit": "unisex",
+        "active_palette_enabled": true,
+        "silhouette": "Parted 60/40 swept-back crown with clean tapered undercut sides in 3/4 foreshortening.",
+        "lighting": "Glossy front-top-left sheen arc across parted locks; stepped shadow on faded right temple."
+      },
+      {
+        "item_id": "hair-asymmetric_buzz_fade_crop",
+        "name": "Asymmetric Buzz-Fade Crop",
+        "slots": [
+          "hair_front",
+          "hair_back"
+        ],
+        "style_fit": "unisex",
+        "active_palette_enabled": true,
+        "silhouette": "Short edgy textured fringe paired with a sharp temple fade that reads clearly at mobile scale.",
+        "lighting": "2-tone cel planes on buzzed sides with bright top-left fringe highlight."
+      },
+      {
+        "item_id": "hair-messy_tousled_wolf_shag",
+        "name": "Messy Tousled Wolf Shag",
+        "slots": [
+          "hair_front",
+          "hair_back"
+        ],
+        "style_fit": "unisex",
+        "active_palette_enabled": true,
+        "silhouette": "Voluminous unisex shag with stray flyaway strands breaking the outer contour.",
+        "lighting": "3 discrete tonal planes; brightest on left cheek framing pieces."
+      }
+    ],
+    "eyes": [
+      {
+        "item_id": "eye-big_chibi_starry",
+        "name": "Big Chibi Starry Eyes",
+        "slot": "eye",
+        "active_palette_enabled": true,
+        "alignment": "larger_and_lower_for_chibi_cute_look",
+        "style": "graphic_and_cel",
+        "notes": "Oversized rounded irises with crisp white catchlights; right eye narrower for 3/4 foreshortening.",
+        "style_fit": "unisex"
+      },
+      {
+        "item_id": "eye-sharp_siren_liner",
+        "name": "Sharp Siren Liner Eyes",
+        "slot": "eye",
+        "active_palette_enabled": true,
+        "alignment": "smaller_and_slightly_higher_for_mature_attitude",
+        "style": "graphic_with_gradient_lid",
+        "notes": "Elongated winged liner with upturned outer corners and sharp upper-lid shadow.",
+        "style_fit": "unisex"
+      },
+      {
+        "item_id": "eye-sleepy_half_lidded",
+        "name": "Sleepy Half-Lidded Eyes",
+        "slot": "eye",
+        "active_palette_enabled": true,
+        "alignment": "standard_orbit_anchor",
+        "style": "cel_shaded",
+        "notes": "Heavy upper eyelids covering top third of iris for a relaxed, cool expression.",
+        "style_fit": "unisex"
+      },
+      {
+        "item_id": "eye-doll_lashes_round",
+        "name": "Doll Lashes Round Eyes",
+        "slot": "eye",
+        "active_palette_enabled": true,
+        "alignment": "slightly_lower_cute_proportion",
+        "style": "graphic",
+        "notes": "Defined top and bottom lash clusters; avoids overly realistic tiny lash hairs.",
+        "style_fit": "unisex"
+      },
+      {
+        "item_id": "eye-edgy_winged_smokey",
+        "name": "Edgy Winged Smokey Eyes",
+        "slot": "eye",
+        "active_palette_enabled": true,
+        "alignment": "mature_narrow_aperture",
+        "style": "gradient_makeup_layers",
+        "notes": "Built with 2-3% incremental low-opacity lid shading layers.",
+        "style_fit": "unisex"
+      },
+      {
+        "item_id": "eye-soft_puppy_droopy",
+        "name": "Soft Puppy Droopy Eyes",
+        "slot": "eye",
+        "active_palette_enabled": true,
+        "alignment": "lower_outer_corner_tilt",
+        "style": "cel_shaded",
+        "notes": "Downturned outer lash line for a sweet, innocent expression.",
+        "style_fit": "unisex"
+      },
+      {
+        "item_id": "eye-mature_almond_glam",
+        "name": "Mature Almond Glam Eyes",
+        "slot": "eye",
+        "active_palette_enabled": true,
+        "alignment": "standard_orbit_anchor",
+        "style": "gradient_makeup_layers",
+        "notes": "Balanced almond aperture with subtle crease shadow.",
+        "style_fit": "unisex"
+      },
+      {
+        "item_id": "eye-sparkle_anime_highlight",
+        "name": "Sparkle Anime Highlight Eyes",
+        "slot": "eye",
+        "active_palette_enabled": true,
+        "alignment": "larger_chibi_proportion",
+        "style": "graphic",
+        "notes": "Dual-tone iris block with multi-point star specular highlights.",
+        "style_fit": "unisex"
+      },
+      {
+        "item_id": "eye-editorial_fox_mono",
+        "name": "Editorial Fox Monolid Eyes",
+        "slot": "eye",
+        "style_fit": "unisex",
+        "active_palette_enabled": true,
+        "alignment": "mature_narrow_aperture",
+        "style": "cel_shaded",
+        "notes": "Sleek gender-neutral almond/monolid shape with minimal lash bulk and crisp top-left catchlight."
+      },
+      {
+        "item_id": "eye-relaxed_stoner_gaze",
+        "name": "Relaxed Heavy-Lid Gaze",
+        "slot": "eye",
+        "style_fit": "unisex",
+        "active_palette_enabled": true,
+        "alignment": "standard_orbit_anchor",
+        "style": "graphic_and_cel",
+        "notes": "Neutral half-lidded expression with subtle lower-lid shadow plane; right eye foreshortened."
+      }
+    ],
+    "eyebrows": [
+      {
+        "item_id": "eyebrow-shaved_short",
+        "name": "Shaved Short Brows",
+        "slot": "eyebrow",
+        "active_palette_enabled": true,
+        "style": "graphic",
+        "notes": "Clean, edgy short brow with a crisp vertical slit; foreshortened on right brow.",
+        "style_fit": "unisex"
+      },
+      {
+        "item_id": "eyebrow-feathered_arch",
+        "name": "Feathered Arch Brows",
+        "slot": "eyebrow",
+        "active_palette_enabled": true,
+        "style": "soft_cel",
+        "notes": "High arch with simplified feathered front strokes.",
+        "style_fit": "unisex"
+      },
+      {
+        "item_id": "eyebrow-straight_cute",
+        "name": "Straight Cute Brows",
+        "slot": "eyebrow",
+        "active_palette_enabled": true,
+        "style": "graphic",
+        "notes": "Level, gentle brows that pair cleanly with big chibi eyes.",
+        "style_fit": "unisex"
+      },
+      {
+        "item_id": "eyebrow-bold_sharp",
+        "name": "Bold Sharp Brows",
+        "slot": "eyebrow",
+        "active_palette_enabled": true,
+        "style": "graphic",
+        "notes": "Thick tapered tail for high-contrast mature looks.",
+        "style_fit": "unisex"
+      },
+      {
+        "item_id": "eyebrow-bleached_editorial",
+        "name": "Bleached Editorial Brows",
+        "slot": "eyebrow",
+        "style_fit": "unisex",
+        "active_palette_enabled": true,
+        "style": "graphic",
+        "notes": "Clean, straight-tapered high-fashion brow designed for dynamic light/pastel palette tinting."
+      }
+    ],
+    "lips_mouths": [
+      {
+        "item_id": "mouth-soft_ombre_pout",
+        "name": "Soft Ombre Pout",
+        "slot": "mouth",
+        "active_palette_enabled": true,
+        "style": "gradient_makeup",
+        "notes": "Layered low-opacity inner tint fading outward; highlight on left side of bottom lip.",
+        "style_fit": "unisex"
+      },
+      {
+        "item_id": "mouth-glossy_heart_lips",
+        "name": "Glossy Heart Lips",
+        "slot": "mouth",
+        "active_palette_enabled": true,
+        "style": "shiny_cel",
+        "notes": "Exaggerated cupids bow with sharp specular gloss pill on bottom-left lip.",
+        "style_fit": "unisex"
+      },
+      {
+        "item_id": "mouth-cute_pill_mouth",
+        "name": "Cute Pill Mouth",
+        "slot": "mouth",
+        "active_palette_enabled": true,
+        "style": "graphic",
+        "notes": "Minimalist rounded-pill open mouth, cute/silly vibe without goofy full teeth.",
+        "style_fit": "unisex"
+      },
+      {
+        "item_id": "mouth-parted_allure_lips",
+        "name": "Parted Allure Lips",
+        "slot": "mouth",
+        "active_palette_enabled": true,
+        "style": "gradient_makeup",
+        "notes": "Subtly parted glam lips with shadow on upper lip and minimal tooth hint.",
+        "style_fit": "unisex"
+      },
+      {
+        "item_id": "mouth-edgy_smirk",
+        "name": "Edgy Smirk",
+        "slot": "mouth",
+        "active_palette_enabled": true,
+        "style": "graphic",
+        "notes": "Asymmetric upturned corner on the left cheek side for 3/4 attitude.",
+        "style_fit": "unisex"
+      },
+      {
+        "item_id": "mouth-tiny_fang_smirk",
+        "name": "Tiny Fang Smirk",
+        "slot": "mouth",
+        "active_palette_enabled": true,
+        "style": "graphic",
+        "notes": "Single subtle fang accent\u2014follows rule to add teeth only when enhancing expression.",
+        "style_fit": "unisex"
+      },
+      {
+        "item_id": "mouth-neutral_matte_lips",
+        "name": "Neutral Matte Lips",
+        "slot": "mouth",
+        "active_palette_enabled": true,
+        "style": "matte_cel",
+        "notes": "Clean 2-tone lip shape designed to let statement glasses or earrings stand out.",
+        "style_fit": "unisex"
+      },
+      {
+        "item_id": "mouth-bold_dark_liner",
+        "name": "Bold Dark Liner Lips",
+        "slot": "mouth",
+        "active_palette_enabled": true,
+        "style": "gradient_makeup",
+        "notes": "Defined outer lip contour with lighter center fill.",
+        "style_fit": "unisex"
+      },
+      {
+        "item_id": "mouth-relaxed_neutral_line",
+        "name": "Relaxed Neutral Soft-Line Mouth",
+        "slot": "mouth",
+        "style_fit": "unisex",
+        "active_palette_enabled": true,
+        "style": "matte_cel",
+        "notes": "Minimalist gender-neutral lip plane with subtle lower-lip shadow and zero heavy gloss."
+      },
+      {
+        "item_id": "mouth-subtle_pierced_pout",
+        "name": "Subtle Pierced Lip Ring Pout",
+        "slot": "mouth",
+        "style_fit": "unisex",
+        "active_palette_enabled": true,
+        "style": "graphic",
+        "notes": "Neutral matte lip with a single silver hoop accent shifted right/down on the 3/4 lower lip."
+      }
+    ],
+    "cheeks_noses_addons": [
+      {
+        "item_id": "blush-soft_gradient_rosy",
+        "name": "Soft Gradient Rosy Blush",
+        "slot": "blush",
+        "active_palette_enabled": true,
+        "style": "gradient_1_to_5_pct_layers",
+        "notes": "Built in 2-3% opacity increments on left cheekbone and narrower right cheek.",
+        "style_fit": "unisex"
+      },
+      {
+        "item_id": "blush-across_nose_sunburn",
+        "name": "Across-Nose Sunburn Blush",
+        "slot": "blush",
+        "active_palette_enabled": true,
+        "style": "gradient_makeup",
+        "notes": "Continuous soft wash spanning left cheek, nose bridge, and right cheek.",
+        "style_fit": "unisex"
+      },
+      {
+        "item_id": "blush-graphic_star_stickers",
+        "name": "Graphic Star Sticker Blush",
+        "slot": "blush",
+        "active_palette_enabled": true,
+        "style": "graphic",
+        "notes": "Crisp flat-vector cheek stickers with minimal layers.",
+        "style_fit": "unisex"
+      },
+      {
+        "item_id": "blush-sculpted_contour_highlight",
+        "name": "Sculpted Cheek Contour & Highlight",
+        "slot": "blush",
+        "active_palette_enabled": true,
+        "style": "gradient_makeup",
+        "notes": "Highlight on left cheekbone/temple, shadow under cheekbone.",
+        "style_fit": "unisex"
+      },
+      {
+        "item_id": "freckle-nose_bridge",
+        "name": "Nose-Bridge Freckles",
+        "slot": "freckle",
+        "active_palette_enabled": true,
+        "style": "graphic_low_opacity",
+        "notes": "Asymmetric cluster following 3/4 nose bridge and left cheek.",
+        "style_fit": "unisex"
+      },
+      {
+        "item_id": "freckle-full_cheek",
+        "name": "Full Cheek Freckles",
+        "slot": "freckle",
+        "active_palette_enabled": true,
+        "style": "graphic_low_opacity",
+        "notes": "Varied dot sizes across both cheeks, denser on closer left cheek.",
+        "style_fit": "unisex"
+      },
+      {
+        "item_id": "nose-cute_button",
+        "name": "Cute Button Nose",
+        "slot": "nose",
+        "active_palette_enabled": true,
+        "style": "cel_shaded",
+        "notes": "Tip highlight from top-left light source with small underside shadow.",
+        "style_fit": "unisex"
+      },
+      {
+        "item_id": "nose-sculpted_3_4_bridge",
+        "name": "Sculpted 3/4 Bridge Nose",
+        "slot": "nose",
+        "active_palette_enabled": true,
+        "style": "cel_shaded",
+        "notes": "Clearer bridge plane change on right side, highlight on tip.",
+        "style_fit": "unisex"
+      },
+      {
+        "item_id": "nose-septum_ring",
+        "name": "Septum Ring Nose",
+        "slot": "nose",
+        "active_palette_enabled": false,
+        "style": "metallic_cel",
+        "notes": "Built-in metallic septum ring with high-contrast highlight and bounce light.",
+        "style_fit": "unisex"
+      },
+      {
+        "item_id": "freckle-opal_dimple_piercings",
+        "name": "Opal Dimple Piercings",
+        "slot": "freckle",
+        "active_palette_enabled": false,
+        "style": "gemstone_cel",
+        "notes": "Iridescent/gemstone studs placed at 3/4 dimple anchors.",
+        "style_fit": "unisex"
+      }
+    ],
+    "tops": [
+      {
+        "item_id": "shirt-cropped_moto_jacket",
+        "name": "Cropped Moto Jacket",
+        "slot": "shirt",
+        "z_order": 70,
+        "active_palette_enabled": false,
+        "geometric_primitive": "cylinder",
+        "centerline_offset": "front_right_and_down",
+        "requires_companion_slot": "requires_pants_or_skirt",
+        "material": "leather_plastic",
+        "notes": "Asymmetric silver zipper shifted right/down; sharp leather specular highlights on left shoulder and sleeve.",
+        "style_fit": "unisex"
+      },
+      {
+        "item_id": "shirt-oversized_graphic_hoodie",
+        "name": "Oversized Graphic Hoodie",
+        "slot": "shirt",
+        "z_order": 70,
+        "active_palette_enabled": false,
+        "geometric_primitive": "cylinder",
+        "centerline_offset": "front_right_and_down",
+        "requires_companion_slot": "requires_pants_or_skirt",
+        "material": "matte_cotton",
+        "notes": "Dropped shoulder silhouette with curved elliptical ribbed hem and chest emblem wrapped around torso cylinder.",
+        "style_fit": "unisex"
+      },
+      {
+        "item_id": "shirt-ruffled_corset_blouse",
+        "name": "Ruffled Corset Blouse",
+        "slot": "shirt",
+        "z_order": 70,
+        "active_palette_enabled": false,
+        "geometric_primitive": "cylinder",
+        "centerline_offset": "front_right_and_down",
+        "requires_companion_slot": "requires_pants_or_skirt",
+        "body_suppression": [
+          "waist_core"
+        ],
+        "material": "matte_cotton",
+        "notes": "Puff sleeves with strong top-left volume highlight; front lacing shifted slightly right and down.",
+        "style_fit": "femme"
+      },
+      {
+        "item_id": "shirt-varsity_bomber",
+        "name": "Varsity Bomber",
+        "slot": "shirt",
+        "z_order": 70,
+        "active_palette_enabled": false,
+        "geometric_primitive": "cylinder",
+        "centerline_offset": "front_right_and_down",
+        "requires_companion_slot": "requires_pants_or_skirt",
+        "material": "wool_stiff",
+        "notes": "Striped elliptical collar and cuffs; snap buttons aligned to 3/4 torso centerline.",
+        "style_fit": "unisex"
+      },
+      {
+        "item_id": "shirt-cropped_ribbed_cardigan",
+        "name": "Cropped Ribbed Cardigan",
+        "slot": "shirt",
+        "z_order": 70,
+        "active_palette_enabled": false,
+        "geometric_primitive": "cylinder",
+        "centerline_offset": "front_right_and_down",
+        "requires_companion_slot": "requires_pants_or_skirt",
+        "material": "wool_stiff",
+        "notes": "V-neck elliptical wrap with 3 discrete cel-shaded knit planes.",
+        "style_fit": "unisex"
+      },
+      {
+        "item_id": "shirt-mesh_layered_tee",
+        "name": "Mesh Layered Grunge Tee",
+        "slot": "shirt",
+        "z_order": 70,
+        "active_palette_enabled": false,
+        "geometric_primitive": "cylinder",
+        "centerline_offset": "front_right_and_down",
+        "requires_companion_slot": "requires_pants_or_skirt",
+        "material": "matte_cotton",
+        "notes": "Single-slot layered-look graphic tee with sheer long sleeves.",
+        "style_fit": "unisex"
+      },
+      {
+        "item_id": "shirt-boxy_workwear_chore_jacket",
+        "name": "Oversized Boxy Workwear Chore Jacket",
+        "slot": "shirt",
+        "style_fit": "unisex",
+        "z_order": 70,
+        "active_palette_enabled": false,
+        "geometric_primitive": "cylinder",
+        "centerline_offset": "front_right_and_down",
+        "requires_companion_slot": "requires_pants_or_skirt",
+        "material": "matte_cotton",
+        "notes": "Color-blocked olive/slate canvas with boxy dropped shoulders, curved elliptical hem, and dual patch pockets."
+      },
+      {
+        "item_id": "shirt-cropped_utility_vest_harness",
+        "name": "Cropped Utility Vest & Harness",
+        "slot": "shirt",
+        "style_fit": "unisex",
+        "z_order": 70,
+        "active_palette_enabled": false,
+        "geometric_primitive": "cylinder",
+        "centerline_offset": "front_right_and_down",
+        "requires_companion_slot": "requires_pants_or_skirt",
+        "material": "wool_stiff",
+        "notes": "Structured charcoal chest rig with elliptical torso straps and foreshortened right-side pocket."
+      },
+      {
+        "item_id": "shirt-relaxed_linen_camp_shirt",
+        "name": "Relaxed Open-Collar Camp Shirt",
+        "slot": "shirt",
+        "style_fit": "unisex",
+        "z_order": 70,
+        "active_palette_enabled": false,
+        "geometric_primitive": "cylinder",
+        "centerline_offset": "front_right_and_down",
+        "requires_companion_slot": "requires_pants_or_skirt",
+        "material": "matte_cotton",
+        "notes": "Breezy short-sleeve camp collar with front placket shifted slightly right and down."
+      }
+    ],
+    "bottoms": [
+      {
+        "item_id": "skirt-pleated_tennis_skirt",
+        "name": "Pleated Tennis Skirt",
+        "slot": "skirt",
+        "z_order": 65,
+        "active_palette_enabled": false,
+        "geometric_primitive": "cone",
+        "centerline_offset": "front_right_and_down",
+        "requires_companion_slot": "requires_shirt",
+        "material": "matte_cotton",
+        "notes": "Flared cone silhouette; pleats fan along curved elliptical hemline.",
+        "style_fit": "femme"
+      },
+      {
+        "item_id": "pants-baggy_cargo_pants",
+        "name": "Baggy Cargo Pants",
+        "slot": "pants",
+        "z_order": 60,
+        "active_palette_enabled": false,
+        "geometric_primitive": "cylinder",
+        "centerline_offset": "front_right_and_down",
+        "requires_companion_slot": "requires_shirt",
+        "material": "matte_cotton",
+        "notes": "Voluminous dual leg cylinders with 3/4 foreshortened side pockets and elliptical ankle toggles.",
+        "style_fit": "unisex"
+      },
+      {
+        "item_id": "pants-high_waist_wide_jeans",
+        "name": "High-Waist Wide Jeans",
+        "slot": "pants",
+        "z_order": 60,
+        "active_palette_enabled": false,
+        "geometric_primitive": "cylinder",
+        "centerline_offset": "front_right_and_down",
+        "requires_companion_slot": "requires_shirt",
+        "material": "matte_cotton",
+        "notes": "Can use zOffset +15 when tucked under cropped tops; frayed elliptical cuffs.",
+        "style_fit": "unisex"
+      },
+      {
+        "item_id": "skirt-tiered_lace_skirt",
+        "name": "Tiered Lace Skirt",
+        "slot": "skirt",
+        "z_order": 65,
+        "active_palette_enabled": false,
+        "geometric_primitive": "cone",
+        "centerline_offset": "front_right_and_down",
+        "requires_companion_slot": "requires_shirt",
+        "material": "matte_cotton",
+        "notes": "Three stepped elliptical ruffle tiers following 3/4 perspective.",
+        "style_fit": "femme"
+      },
+      {
+        "item_id": "pants-pleated_tailored_trousers",
+        "name": "Pleated Tailored Trousers",
+        "slot": "pants",
+        "z_order": 60,
+        "active_palette_enabled": false,
+        "geometric_primitive": "cylinder",
+        "centerline_offset": "front_right_and_down",
+        "requires_companion_slot": "requires_shirt",
+        "material": "wool_stiff",
+        "notes": "Crisp center creases shifted slightly right on the 3/4 legs.",
+        "style_fit": "unisex"
+      },
+      {
+        "item_id": "skirt-asymmetric_plaid_mini",
+        "name": "Asymmetric Plaid Mini",
+        "slot": "skirt",
+        "z_order": 65,
+        "active_palette_enabled": false,
+        "geometric_primitive": "cone",
+        "centerline_offset": "front_right_and_down",
+        "requires_companion_slot": "requires_shirt",
+        "material": "wool_stiff",
+        "notes": "Plaid grid warps smoothly around the cone curve.",
+        "style_fit": "unisex"
+      },
+      {
+        "item_id": "pants-relaxed_pleated_wide_trousers",
+        "name": "Relaxed Pleated Wide-Leg Trousers",
+        "slot": "pants",
+        "style_fit": "unisex",
+        "z_order": 60,
+        "active_palette_enabled": false,
+        "geometric_primitive": "cylinder",
+        "centerline_offset": "front_right_and_down",
+        "requires_companion_slot": "requires_shirt",
+        "material": "wool_stiff",
+        "notes": "Taupe wide-leg cylinders with cuffed elliptical hems and deep front pleats."
+      },
+      {
+        "item_id": "pants-distressed_baggy_carpenter_jeans",
+        "name": "Distressed Baggy Carpenter Jeans",
+        "slot": "pants",
+        "style_fit": "unisex",
+        "z_order": 60,
+        "active_palette_enabled": false,
+        "geometric_primitive": "cylinder",
+        "centerline_offset": "front_right_and_down",
+        "requires_companion_slot": "requires_shirt",
+        "material": "matte_cotton",
+        "notes": "Washed indigo loose-fit denim with hammer loop on closer left leg and cel-shaded knee rips."
+      }
+    ],
+    "full_body": [
+      {
+        "item_id": "dress-fairycore_a_line",
+        "name": "Fairycore A-Line Dress",
+        "slot": "dress",
+        "z_order": 75,
+        "active_palette_enabled": false,
+        "geometric_primitive": "cone",
+        "centerline_offset": "front_right_and_down",
+        "requires_companion_slot": "replaces_shirt_and_bottoms",
+        "material": "matte_cotton",
+        "notes": "Cylinder bodice transitioning into flared cone skirt with curved elliptical hem.",
+        "style_fit": "femme"
+      },
+      {
+        "item_id": "fullsuit-cyberpunk_techwear_jumpsuit",
+        "name": "Cyberpunk Techwear Jumpsuit",
+        "slot": "fullsuit",
+        "z_order": 75,
+        "active_palette_enabled": false,
+        "geometric_primitive": "cylinder",
+        "centerline_offset": "front_right_and_down",
+        "requires_companion_slot": "replaces_shirt_and_bottoms",
+        "material": "leather_plastic",
+        "notes": "Neon trim follows 3/4 seams and elliptical knee/thigh straps.",
+        "style_fit": "unisex"
+      },
+      {
+        "item_id": "dress-goth_velvet_mini",
+        "name": "Goth Velvet Mini Dress",
+        "slot": "dress",
+        "z_order": 75,
+        "active_palette_enabled": false,
+        "geometric_primitive": "cone",
+        "centerline_offset": "front_right_and_down",
+        "requires_companion_slot": "replaces_shirt_and_bottoms",
+        "body_suppression": [
+          "waist_core"
+        ],
+        "material": "silk_shiny",
+        "notes": "Sweetheart neckline shifted right/down; sheer bishop sleeves with cel-shaded folds.",
+        "style_fit": "femme"
+      },
+      {
+        "item_id": "dress-cozy_knit_sweater_dress",
+        "name": "Cozy Knit Sweater Dress",
+        "slot": "dress",
+        "z_order": 75,
+        "active_palette_enabled": false,
+        "geometric_primitive": "cylinder",
+        "centerline_offset": "front_right_and_down",
+        "requires_companion_slot": "replaces_shirt_and_bottoms",
+        "material": "wool_stiff",
+        "notes": "Oversized turtleneck cylinder with cable-knit pattern following torso wrap.",
+        "style_fit": "unisex"
+      },
+      {
+        "item_id": "fullsuit-retro_denim_overalls",
+        "name": "Retro Denim Overalls",
+        "slot": "fullsuit",
+        "z_order": 75,
+        "active_palette_enabled": false,
+        "geometric_primitive": "cylinder",
+        "centerline_offset": "front_right_and_down",
+        "requires_companion_slot": "replaces_shirt_and_bottoms",
+        "material": "matte_cotton",
+        "notes": "Single-slot overall set with bib pocket shifted right/down.",
+        "style_fit": "unisex"
+      },
+      {
+        "item_id": "dress-celestial_slip_gown",
+        "name": "Celestial Slip Gown",
+        "slot": "dress",
+        "z_order": 75,
+        "active_palette_enabled": false,
+        "geometric_primitive": "cone",
+        "centerline_offset": "front_right_and_down",
+        "requires_companion_slot": "replaces_shirt_and_bottoms",
+        "material": "silk_shiny",
+        "notes": "Flowing bias-cut sheen with top-left highlight band.",
+        "style_fit": "femme"
+      },
+      {
+        "item_id": "fullsuit-tailored_monastic_trench",
+        "name": "Tailored Monastic Trench Coat",
+        "slot": "fullsuit",
+        "style_fit": "unisex",
+        "z_order": 75,
+        "active_palette_enabled": false,
+        "geometric_primitive": "cone",
+        "centerline_offset": "front_right_and_down",
+        "requires_companion_slot": "replaces_shirt_and_bottoms",
+        "material": "wool_stiff",
+        "notes": "Long flowing obsidian coat with curved elliptical belt wrap and strong top-left lapel highlight."
+      },
+      {
+        "item_id": "fullsuit-oversized_utility_jumpsuit",
+        "name": "Oversized Utility Jumpsuit",
+        "slot": "fullsuit",
+        "style_fit": "unisex",
+        "z_order": 75,
+        "active_palette_enabled": false,
+        "geometric_primitive": "cylinder",
+        "centerline_offset": "front_right_and_down",
+        "requires_companion_slot": "replaces_shirt_and_bottoms",
+        "material": "matte_cotton",
+        "notes": "Sage green boiler suit with cinched elliptical waist and bloused sleeves."
+      }
+    ],
+    "hats": [
+      {
+        "item_id": "hat-cat_ear_knit_beanie",
+        "name": "Cat-Ear Knit Beanie",
+        "slot": "hat",
+        "z_order": 90,
+        "active_palette_enabled": false,
+        "geometric_primitive": "sphere",
+        "centerline_offset": "front_right_and_down",
+        "material": "wool_stiff",
+        "notes": "Elliptical ribbed cuff wrapping the 3/4 skull; right ear foreshortened.",
+        "style_fit": "unisex"
+      },
+      {
+        "item_id": "hat-wide_brim_witch_hat",
+        "name": "Wide-Brim Witch Hat",
+        "slot": "hat",
+        "z_order": 90,
+        "active_palette_enabled": false,
+        "geometric_primitive": "cone",
+        "centerline_offset": "front_right_and_down",
+        "material": "wool_stiff",
+        "notes": "Wide elliptical brim casting shadow onto forehead; cone tip tilted back-left.",
+        "style_fit": "unisex"
+      },
+      {
+        "item_id": "hat-studded_beret",
+        "name": "Studded Beret",
+        "slot": "hat",
+        "z_order": 90,
+        "active_palette_enabled": false,
+        "geometric_primitive": "sphere",
+        "centerline_offset": "front_right_and_down",
+        "material": "wool_stiff",
+        "notes": "Tilted crown with metallic studs following the curved band.",
+        "style_fit": "unisex"
+      },
+      {
+        "item_id": "hat-fisherman_ribbed_watch_cap",
+        "name": "Fisherman Ribbed Watch Cap",
+        "slot": "hat",
+        "style_fit": "unisex",
+        "z_order": 90,
+        "active_palette_enabled": false,
+        "geometric_primitive": "sphere",
+        "centerline_offset": "front_right_and_down",
+        "material": "wool_stiff",
+        "notes": "Short-cuffed unisex beanie sitting above the ears with curved elliptical rib lines."
+      }
+    ],
+    "shoes": [
+      {
+        "item_id": "shoes-chunky_platform_boots",
+        "name": "Chunky Platform Boots",
+        "slot": "shoes",
+        "z_order": 50,
+        "active_palette_enabled": false,
+        "geometric_primitive": "isometric_footprint_box",
+        "centerline_offset": "front_right_and_down",
+        "material": "leather_plastic",
+        "notes": "Grounded on 3/4 isometric footprint box; highlight on front-left toe.",
+        "style_fit": "unisex"
+      },
+      {
+        "item_id": "shoes-retro_high_top_sneakers",
+        "name": "Retro High-Top Sneakers",
+        "slot": "shoes",
+        "z_order": 50,
+        "active_palette_enabled": false,
+        "geometric_primitive": "isometric_footprint_box",
+        "centerline_offset": "front_right_and_down",
+        "material": "matte_cotton",
+        "notes": "3/4 perspective soles and laces; bright highlight on front-left toe cap.",
+        "style_fit": "unisex"
+      },
+      {
+        "item_id": "shoes-mary_jane_platforms",
+        "name": "Mary Jane Platforms",
+        "slot": "shoes",
+        "z_order": 50,
+        "active_palette_enabled": false,
+        "geometric_primitive": "isometric_footprint_box",
+        "centerline_offset": "front_right_and_down",
+        "material": "leather_plastic",
+        "notes": "Glossy patent leather speculars on left toe and strap buckles.",
+        "style_fit": "femme"
+      },
+      {
+        "item_id": "shoes-fluffy_bunny_slippers",
+        "name": "Fluffy Bunny Slippers",
+        "slot": "shoes",
+        "z_order": 50,
+        "active_palette_enabled": false,
+        "geometric_primitive": "isometric_footprint_box",
+        "centerline_offset": "front_right_and_down",
+        "material": "fur_plush",
+        "notes": "Chunky mobile-readable plush silhouettes on 3/4 footprint plane.",
+        "style_fit": "femme"
+      },
+      {
+        "item_id": "shoes-chunky_lug_chelsea_boots",
+        "name": "Chunky Lug-Sole Chelsea Boots",
+        "slot": "shoes",
+        "style_fit": "unisex",
+        "z_order": 50,
+        "active_palette_enabled": false,
+        "geometric_primitive": "isometric_footprint_box",
+        "centerline_offset": "front_right_and_down",
+        "material": "leather_plastic",
+        "notes": "Matte black elastic-gore boots grounded on 3/4 isometric footprint boxes with front-left toe highlight."
+      }
+    ],
+    "bags_and_plushies": [
+      {
+        "item_id": "bag-quilted_mini_crossbody",
+        "name": "Quilted Mini Crossbody",
+        "slot": "bag",
+        "z_order": 85,
+        "active_palette_enabled": false,
+        "geometric_primitive": "isometric_footprint_box",
+        "centerline_offset": "front_right_and_down",
+        "material": "leather_plastic",
+        "notes": "3/4 top-down box perspective with gold chain strap wrapping torso.",
+        "style_fit": "unisex"
+      },
+      {
+        "item_id": "bag-winged_heart_backpack",
+        "name": "Winged Heart Backpack",
+        "slot": "bag",
+        "z_order": 85,
+        "active_palette_enabled": false,
+        "geometric_primitive": "isometric_footprint_box",
+        "centerline_offset": "back_left_and_up",
+        "material": "leather_plastic",
+        "notes": "Back-facing center shifted slightly left and up; right wing foreshortened.",
+        "style_fit": "unisex"
+      },
+      {
+        "item_id": "plushie-sleepy_boba_plushie",
+        "name": "Sleepy Boba Plushie",
+        "slot": "plushie",
+        "z_order": 86,
+        "active_palette_enabled": false,
+        "geometric_primitive": "cylinder",
+        "centerline_offset": "front_right_and_down",
+        "material": "fur_plush",
+        "notes": "3/4 top-down cylinder cradled on arm/hip with simplified cel shading.",
+        "style_fit": "unisex"
+      },
+      {
+        "item_id": "bag-star_ita_tote",
+        "name": "Star Window Ita Tote",
+        "slot": "bag",
+        "z_order": 85,
+        "active_palette_enabled": false,
+        "geometric_primitive": "isometric_footprint_box",
+        "centerline_offset": "front_right_and_down",
+        "material": "leather_plastic",
+        "notes": "3/4 shoulder bag with clear window plane.",
+        "style_fit": "unisex"
+      },
+      {
+        "item_id": "bag-minimalist_crossbody_sling_chain",
+        "name": "Minimalist Crossbody Sling & Silver Chain",
+        "slot": "bag",
+        "style_fit": "unisex",
+        "z_order": 85,
+        "active_palette_enabled": false,
+        "geometric_primitive": "isometric_footprint_box",
+        "centerline_offset": "front_right_and_down",
+        "material": "leather_plastic",
+        "notes": "3/4 top-down boxy nylon/leather sling with metallic silver chain link strap."
+      }
+    ],
+    "auras": [
+      {
+        "item_id": "aura-celestial_moon_halo",
+        "name": "Celestial Moon Halo",
+        "slot": "aura",
+        "z_order": 100,
+        "active_palette_enabled": false,
+        "geometric_primitive": "flat_graphic_plane",
+        "projection_mode": "straight_on_graphic_aura_only",
+        "material": "metallic_gold",
+        "notes": "Outermost environment layer; straight-on graphic halo with gold highlight-to-orange shadow ramp.",
+        "style_fit": "unisex"
+      },
+      {
+        "item_id": "aura-pixel_glitch_sparkles",
+        "name": "Pixel Glitch Sparkles",
+        "slot": "aura",
+        "z_order": 100,
+        "active_palette_enabled": false,
+        "geometric_primitive": "flat_graphic_plane",
+        "projection_mode": "straight_on_graphic_aura_only",
+        "material": "iridescent_holo",
+        "notes": "Straight-on graphic overlay framing the avatar silhouette.",
+        "style_fit": "unisex"
+      },
+      {
+        "item_id": "aura-floating_sakura_petals",
+        "name": "Floating Sakura Petals",
+        "slot": "aura",
+        "z_order": 100,
+        "active_palette_enabled": false,
+        "geometric_primitive": "flat_graphic_plane",
+        "projection_mode": "straight_on_graphic_aura_only",
+        "material": "matte_cotton",
+        "notes": "Ambient foreground petals distributed around the head and shoulders.",
+        "style_fit": "unisex"
+      },
+      {
+        "item_id": "aura-neon_cyber_grid",
+        "name": "Neon Cyber Grid Frame",
+        "slot": "aura",
+        "z_order": 100,
+        "active_palette_enabled": false,
+        "geometric_primitive": "flat_graphic_plane",
+        "projection_mode": "straight_on_graphic_aura_only",
+        "material": "iridescent_holo",
+        "notes": "Outermost ambient frame; fixed neon cyan/magenta colors.",
+        "style_fit": "unisex"
+      },
+      {
+        "item_id": "aura-monochrome_orbital_rings",
+        "name": "Monochrome Orbital Rings Aura",
+        "slot": "aura",
+        "style_fit": "unisex",
+        "z_order": 100,
+        "active_palette_enabled": false,
+        "geometric_primitive": "flat_graphic_plane",
+        "centerline_offset": "centered_overlay",
+        "material": "iridescent_holo",
+        "notes": "Graphic geometric chrome rings drawn straight-on with minimal skew."
+      }
+    ]
+  }
+}
